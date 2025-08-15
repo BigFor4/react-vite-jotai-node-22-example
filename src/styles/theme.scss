@@ -1,0 +1,31 @@
+:root {
+   
+}
+
+/* Update body styles to use CSS variables as fallback */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Lexend Exa", sans-serif;
+    background-color: var(--bg-primary, #fefbf6);
+    color: var(--text-secondary, #2c2c2c);
+}
+
+.ol-attribution {
+    display: none !important;
+}
+.ol-zoom {
+    display: none !important;
+}
+
+.ol-overlay-label-unit-draw {
+    pointer-events: none !important;
+}
+
+.ant-btn-icon {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
